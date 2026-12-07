@@ -1,0 +1,38 @@
+{
+  "mountain": [
+    "Welcome to the Field Notes series.",
+    "Today we are following the light across the valley.",
+    "Watch how the shoreline changes as the sun rises.",
+    "Join us next time for another look outdoors."
+  ],
+  "city": [
+    "Welcome to the city at dusk.",
+    "Street lights begin to trace the evening commute.",
+    "From above, the avenues form a clear grid.",
+    "Thanks for joining us on this short city tour."
+  ],
+  "ocean": [
+    "Today we are taking the scenic route.",
+    "Look for the way the hills frame the horizon.",
+    "The best view is often just beyond the next turn.",
+    "See you on the next trip."
+  ],
+  "studio": [
+    "Welcome to the studio.",
+    "This is where our team reviews the weekly projects.",
+    "Use the shared checklist before sending a final version.",
+    "Ask a teammate if you need a second opinion."
+  ],
+  "forest": [
+    "Welcome to the forest trail.",
+    "Listen for the quiet sounds under the canopy.",
+    "Stay on the marked path as it bends to the left.",
+    "Leave the trail as you found it."
+  ],
+  "desert": [
+    "Welcome to the desert at sunrise.",
+    "The sand changes color as the light moves.",
+    "Notice the shadows along the narrow ridge.",
+    "Thanks for exploring with us."
+  ]
+}

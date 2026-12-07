@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-shell: #111a27;
+  --color-ink: #162333;
+  --color-muted: #536174;
+  --color-line: #dfe5ed;
+  --color-canvas: #f4f6fa;
+  --color-accent: #204dcc;
+  --color-accent-dark: #163ba6;
+}
+@layer base {
+  body { @apply bg-canvas font-sans text-ink antialiased; }
+  :is(button, a, input, select, textarea):focus-visible { @apply outline-2 outline-offset-3 outline-accent; }
+  button:not(:disabled) { @apply cursor-pointer; }
+}
+@layer components {
+  .panel { @apply rounded-xl border border-line bg-white shadow-xs; }
+  .control { @apply rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink; }
+  .primary { @apply inline-flex items-center justify-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white hover:bg-accent-dark disabled:cursor-not-allowed disabled:opacity-50; }
+  .secondary { @apply inline-flex items-center justify-center gap-2 rounded-lg border border-line bg-white px-3.5 py-2.5 text-sm font-semibold text-ink hover:bg-canvas; }
+}
